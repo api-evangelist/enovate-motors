@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Enovate Motors is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Enovate Motors (天际汽车) is a Chinese electric vehicle manufacturer founded in 2015, focusing on smart, connected EVs and autonomous driving technologies. The company offers a range of models such as the ME5, ME7 and ME‑S, and provides services including vehicle reservation, test‑drive booking, and after‑sales support through its official website and mobile app. Enovate aims to accelerate sustainable mobility with innovative design and digital integration.
 
 **Areas:** Company
 
 ## Enovate Motors on APIs.io
 
 Everything profiled for Enovate Motors is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/enovate-motors/](https://apis.io/providers/enovate-motors/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Enovate Motors API](https://apis.io/apis/enovate-motors/enovate-motors-api/) — Developer documentation placeholder; no machine-readable spec discovered.
 
 ### Published properties
 
@@ -92,11 +96,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 3.4** — minimal · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 5.2** — minimal · rubric 0.30.0 · scored 2026-12-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 44.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 9.5 |
